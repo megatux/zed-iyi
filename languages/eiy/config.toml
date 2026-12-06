@@ -1,0 +1,6 @@
+name = "iyi template"
+grammar = "ecr"
+path_suffixes = ["eiy"]
+block_comment = ["<%#", "%>"]
+autoclose_before = ">})"
+brackets = [{ start = "<", end = ">", close = true, newline = true }]

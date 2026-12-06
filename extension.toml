@@ -1,0 +1,22 @@
+id = "iyi"
+name = "iyi"
+version = "0.1.0"
+schema_version = 1
+authors = ["Cristian Molina"]
+description = "iyi language support: highlighting (tree-sitter Crystal grammar), .eiy templates, and the iyi language server (`iyi lsp`)."
+repository = "https://github.com/megatux/zed-iyi"
+
+[grammars.crystal]
+repository = "https://github.com/crystal-lang-tools/tree-sitter-crystal"
+commit = "2af0dc12e65b98ea4c9737f645776277ef8d8f55"
+
+[grammars.ecr]
+repository = "https://github.com/crystal-lang-tools/tree-sitter-ecr"
+commit = "7cbfc5d1ced8572e8702174c86b20dd29a675da5"
+
+[language_servers.iyi]
+name = "iyi"
+languages = ["iyi"]
+
+[language_servers.iyi.language_ids]
+iyi = "iyi"
