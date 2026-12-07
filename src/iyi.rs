@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+// Copyright (C) 2026 Cristian Molina
+
 //! Zed extension for iyi: starts `iyi lsp` over stdio.
 //!
 //! The binary is found on the worktree's PATH (Zed reads the project's shell

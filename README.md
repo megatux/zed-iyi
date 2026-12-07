@@ -43,4 +43,12 @@ The tree-sitter grammars and the highlighting queries come from
 
 ## License
 
-MIT
+Copyright (C) 2026 Cristian Molina
+
+This extension is free software: you can redistribute it and/or modify it under
+the terms of the GNU General Public License as published by the Free Software
+Foundation, either version 3 of the License, or (at your option) any later
+version. See `LICENSE`.
+
+The grammars and the queries taken from zed-crystal remain under the MIT
+License (`LICENSE.zed-crystal`).
